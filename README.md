@@ -1,16 +1,67 @@
-# React + Vite
+# 🛍️ Campus Marketplace
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### A student-to-student marketplace built for campus communities.
 
-Currently, two official plugins are available:
+## 🌍 About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Campus Marketplace** is a web-based platform designed to connect students within a specific university campus, allowing them to buy, sell and trade goods with other members of their campus community.
 
-## React Compiler
+The idea behind the platform is to create a convenient marketplace where students can find affordable items from fellow students, while giving others an opportunity to sell or exchange goods they no longer need.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+By focusing on a particular campus, the platform aims to make student trading more accessible and relevant to the university community.
 
-## Expanding the ESLint configuration
+## 💡 The Problem
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Students frequently need goods such as textbooks, electronics, clothing, furniture and other everyday essentials. However, finding affordable items within their campus community can be challenging.
+
+At the same time, students may own items they no longer use but have limited ways to connect with other students who might need them.
+
+## 🚀 The Solution
+
+Campus Marketplace aims to provide a dedicated online space where students can:
+
+- **Buy:** Discover goods listed by other students on their campus.
+- **Sell:** List items they no longer need and connect with potential buyers.
+- **Trade:** Exchange goods with other members of their campus community.
+- **Connect:** Interact with other students through a campus-focused marketplace.
+
+## 🎯 Project Objectives
+
+- Encourage affordable buying and selling among students.
+- Promote the reuse and exchange of goods.
+- Create opportunities for students to earn additional income.
+- Make it easier to discover products within a specific campus.
+- Build a digital marketplace around the needs of university communities.
+
+## 🛠️ Technology Stack
+
+The original project included the following technologies:
+
+- **Frontend:** React and JavaScript
+- **Backend / Database:** Supabase
+- **Version Control:** Git and GitHub
+
+## 🔐 Authentication
+
+The remaining project components include the login and registration interfaces, which formed part of the user authentication experience.
+
+## 📌 Project Status
+
+The original application was developed collaboratively. However, access to the original repository was subsequently lost, leaving only the login and registration components available.
+
+This repository preserves the available work and documents the original concept and objectives. The complete marketplace is not currently available in this repository.
+
+## 🌱 Future Development
+
+If rebuilt, the project could be extended with:
+
+- Campus-specific student registration and authentication.
+- Product listings with images, descriptions and prices.
+- Product categories and search functionality.
+- Student-to-student messaging.
+- Product trading and exchange functionality.
+- User profiles and listing management.
+
+---
+
+**A project exploring how technology can make campus communities more connected through student-driven commerce.**
